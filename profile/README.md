@@ -4,7 +4,7 @@
 
 <h1 align="center">Tickrivo</h1>
 
-<p align="center">Market replay, backtesting, and trade analysis for traders.</p>
+<p align="center">Market replay, backtesting, trade analysis, and prop firm challenge simulation.</p>
 
 <p align="center">
   <a href="https://tickrivo.com/">Website</a> ·
