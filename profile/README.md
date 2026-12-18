@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://tickrivo.com/src/brand/tickrivo-symbol-r81.svg" width="72" height="72" alt="Tickrivo logo">
+  <img src="https://raw.githubusercontent.com/tickrivo/.github/main/profile/tickrivo-logo.svg" width="300" alt="Tickrivo logo">
 </p>
 
 <h1 align="center">Tickrivo</h1>
